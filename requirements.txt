@@ -1,0 +1,16 @@
+# ============================================
+# Requirements for Titanic Binary Classification
+# ============================================
+
+pandas
+numpy
+matplotlib
+seaborn
+scikit-learn
+xgboost
+torch
+torchvision
+ipykernel
+ipywidgets
+tqdm
+joblib
